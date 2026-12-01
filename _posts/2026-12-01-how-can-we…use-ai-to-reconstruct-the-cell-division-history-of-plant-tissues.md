@@ -9,7 +9,7 @@ excerpt: >
   Together with Kumud Saini in Sarah Robinson’s group from the Sainsbury Laboratory, I am studying thermomorphogenesis,  the phenomenon of how organ development is altered by temperature. We are using the most widely used model plant in biology - Arabidopsis thaliana – to investigate fundamental principles underpinning the response. Scientists are interested in how leaves grow differently depending on the ambient temperature,  warmer temperatures cause the leaves to be longer and narrower which can result in less desirable appearance and food waste. We therefore wanted to better understand what was driving the differences in leaf growth at different temperatures.  
 author: Elise Laruelle, Research Associate, the Sainsbury Laboratory
 date: 2026-12-01T14:17:45+00:00
-image: /assets/uploads/elise-laruelle-blogpost-photo.jpg
+image: /assets/uploads/elise-laruelle-blogpost-photo-1-.jpg
 ---
 Climate change is increasingly threatening the foundations of food security, making understanding how plants grow and their responses to abiotic stress an increasingly important area of research. 
 
