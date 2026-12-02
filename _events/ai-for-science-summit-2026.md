@@ -12,6 +12,10 @@ T﻿he event has now concluded. Thank you to everyone who joined us! Please find
 
 ![](/assets/uploads/2026-11-24-ai-for-science-summit-graphic.jpg)
 
+
+
+
+
 ![](/assets/uploads/2026-11-24-ai-for-science-summit-community-board.jpg)
 
 The 2026 AI for Science Summit is taking place at Churchill College, Cambridge, on Tuesday 24 November.
