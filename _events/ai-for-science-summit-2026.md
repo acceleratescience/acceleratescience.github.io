@@ -10,11 +10,7 @@ link_to: ""
 
 T﻿he event has now concluded. Thank you to everyone who joined us! Please find below the artwork created to summarise the day created by our partners Scriberia.
 
-![](/assets/uploads/2026-11-24-ai-for-science-summit-graphic-.jpg)
-
-
-
-
+![](/assets/uploads/2026-11-24-ai-for-science-summit-graphic.jpg)
 
 ![](/assets/uploads/2026-11-24-ai-for-science-summit-community-board.jpg)
 
