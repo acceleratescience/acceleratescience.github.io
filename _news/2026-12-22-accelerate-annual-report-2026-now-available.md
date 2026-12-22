@@ -28,4 +28,4 @@ Six years of Accelerate offer lessons for universities and funders seeking to su
 
 Thank you to everyone who has taken part in Accelerate this year, and to Schmidt Sciences for their support. 
 
-[Read the 2026 annual report](https://science.ai.cam.ac.uk/assets/uploads/apsci-annual-report-2026.pdf)
+**[Read the 2026 annual report](https://science.ai.cam.ac.uk/assets/uploads/apsci-annual-report-2026.pdf)**
